@@ -1,0 +1,153 @@
+.lodge-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 1.15rem 0;
+  transition: background-color 0.3s ease, padding 0.3s ease, box-shadow 0.3s ease;
+  background: linear-gradient(to bottom, rgba(20, 29, 22, 0.82), rgba(20, 29, 22, 0));
+}
+
+.lodge-header--scrolled {
+  background-color: #18261c;
+  padding: 0.75rem 0;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
+}
+
+.lodge-header__container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lodge-header__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.lodge-header__logo-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: #c88a4b;
+  color: #18261c;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.04em;
+}
+
+.lodge-header__brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.lodge-header__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.lodge-header__subtitle {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #e4c9a8;
+}
+
+.lodge-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.lodge-header__link {
+  background: none;
+  border: none;
+  color: #f4efe6;
+  font-size: 0.94rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.35rem 0;
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+.lodge-header__link:hover {
+  color: #e0a96d;
+}
+
+.lodge-header__cta {
+  background-color: #c88a4b;
+  color: #141f17;
+  border: none;
+  padding: 0.65rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.lodge-header__cta:hover {
+  background-color: #d99b5b;
+  transform: translateY(-1px);
+}
+
+.lodge-header__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.35rem;
+}
+
+.lodge-header__hamburger span {
+  width: 26px;
+  height: 2.5px;
+  background-color: #ffffff;
+  border-radius: 2px;
+}
+
+@media (max-width: 900px) {
+  .lodge-header__hamburger {
+    display: flex;
+  }
+
+  .lodge-header__nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #18261c;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.25rem 1.5rem 1.75rem;
+    gap: 1rem;
+    display: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .lodge-header__nav.is-open {
+    display: flex;
+  }
+
+  .lodge-header__cta {
+    width: 100%;
+    text-align: center;
+  }
+}

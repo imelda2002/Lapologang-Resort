@@ -1,0 +1,218 @@
+.location-section {
+  background-color: #faf7f2;
+  padding-top: 5.5rem;
+}
+
+.location-section__container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1.5rem 5rem;
+}
+
+.location-section__header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 3.25rem;
+}
+
+.attractions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.attraction-card {
+  background-color: #ffffff;
+  border: 1px solid #e7e0d4;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 20px rgba(24, 38, 28, 0.04);
+}
+
+.attraction-card__img-wrap {
+  position: relative;
+  height: 175px;
+}
+
+.attraction-card__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.attraction-card__tag {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  background-color: rgba(24, 38, 28, 0.88);
+  color: #f3d2ad;
+  padding: 0.28rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.attraction-card__body {
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.attraction-card__distance {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #9e6a36;
+  margin-bottom: 0.35rem;
+}
+
+.attraction-card__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  color: #18261c;
+  margin: 0 0 0.55rem;
+}
+
+.attraction-card__desc {
+  font-size: 0.89rem;
+  line-height: 1.55;
+  color: #556358;
+  margin: 0;
+}
+
+/* Location & Contact Card */
+.location-card {
+  background-color: #ffffff;
+  border: 1px solid #e5ddd0;
+  border-radius: 18px;
+  padding: 2.5rem;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.location-card__info h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.65rem;
+  color: #18261c;
+  margin: 0 0 0.9rem;
+}
+
+.location-card__info p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #49574c;
+  margin: 0 0 0.65rem;
+}
+
+.location-card__contacts {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #eee7dc;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.location-card__contacts div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.location-card__contacts span {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #748277;
+}
+
+.location-card__contacts strong {
+  font-size: 0.92rem;
+  color: #18261c;
+}
+
+.location-card__directions {
+  background-color: #1e3525;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 1.75rem;
+}
+
+.location-card__directions h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  margin: 0 0 1rem;
+  color: #f3c894;
+}
+
+.location-card__directions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.location-card__directions li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.location-card__directions li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Footer */
+.lodge-footer {
+  background-color: #141f17;
+  color: #cfd8d1;
+  padding: 2rem 1.5rem;
+}
+
+.lodge-footer__container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.lodge-footer__container strong {
+  color: #ffffff;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.08rem;
+}
+
+.lodge-footer__container p {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 1024px) {
+  .attractions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .location-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .attractions-grid,
+  .location-card__contacts {
+    grid-template-columns: 1fr;
+  }
+}
